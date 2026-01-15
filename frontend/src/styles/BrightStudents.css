@@ -1,0 +1,130 @@
+.bright-page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+  font-family: "Poppins", sans-serif;
+  background: #f4f7f6;
+  min-height: 100vh;
+}
+
+.back-btn {
+  background: #0f3d2e;
+  color: #fff;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #0d3326;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.students-list {
+  flex: 2;
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.students-list h2 {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.student-card {
+  display: flex;
+  align-items: center;
+  background: #fefefe;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  border-left: 5px solid #0f5132;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  background: #0f5132;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-right: 15px;
+}
+
+.info h3 {
+  margin: 0;
+}
+
+.achievement {
+  color: #b45309;
+  font-weight: 600;
+}
+
+.nominated-by {
+  font-style: italic;
+  color: #2563eb;
+}
+
+.nomination-box {
+  flex: 1;
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  min-width: 280px;
+}
+
+.nomination-box h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.nomination-box input,
+.nomination-box textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #0f3d2e;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .content-wrapper {
+    flex-direction: column;
+  }
+}

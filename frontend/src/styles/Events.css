@@ -1,0 +1,147 @@
+.events-body {
+  padding: 25px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fdf6e3, #e6f0ea);
+  font-family: "Poppins", sans-serif;
+}
+
+.events-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.events-header h1 {
+  font-size: 34px;
+  color: #1a3b2c;
+}
+
+.events-header p {
+  color: #555;
+  margin-top: 5px;
+}
+
+.back-btn {
+  position: absolute;
+  left: 25px;
+  top: 25px;
+  padding: 8px 18px;
+  border-radius: 12px;
+  border: none;
+  background: #1a3b2c;
+  color: #fff;
+  cursor: pointer;
+}
+
+.create-event-card {
+  max-width: 650px;
+  margin: auto;
+  background: white;
+  padding: 22px;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+}
+
+.create-event-card h3 {
+  margin-bottom: 15px;
+}
+
+.create-event-card input,
+.create-event-card textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.create-event-card button {
+  width: 100%;
+  padding: 12px;
+  background: #1a3b2c;
+  color: white;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.event-section {
+  margin-top: 40px;
+}
+
+.section-title {
+  margin-bottom: 15px;
+}
+
+.section-title.green { color: #15803d; }
+.section-title.blue { color: #1d4ed8; }
+.section-title.gray { color: #374151; }
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.event-card {
+  background: #fdf6e3;
+  padding: 18px;
+  border-radius: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+}
+
+.event-card h3 {
+  margin-bottom: 6px;
+}
+
+.date, .location, .poster {
+  font-size: 13px;
+  color: #444;
+}
+
+.event-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 500px;
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.register-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: #1a3b2c;
+  color: white;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.empty-text {
+  color: #777;
+  font-style: italic;
+}

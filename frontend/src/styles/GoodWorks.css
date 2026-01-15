@@ -1,0 +1,115 @@
+.goodworks-page {
+  padding: 30px;
+  font-family: 'Poppins', sans-serif;
+  background: #f0f4f8;
+  min-height: 100vh;
+}
+
+.go-back-btn {
+  padding: 10px 18px;
+  background: #1e40af;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 30px;
+  transition: 0.3s;
+}
+.go-back-btn:hover { background: #2563eb; transform: scale(1.05); }
+
+.page-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #111827;
+}
+
+.goodworks-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Submission box bigger */
+.submit-box {
+  flex: 1.2;
+  min-width: 380px;
+  max-width: 450px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.submit-box h2 { margin-bottom: 20px; color: #1e40af; font-size: 1.4rem; }
+
+.submit-form input, .submit-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+}
+.submit-form textarea { min-height: 100px; resize: vertical; }
+.submit-form button {
+  width: 100%;
+  padding: 14px;
+  background: #1e40af;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.submit-form button:hover { background: #2563eb; transform: scale(1.05); }
+
+/* Approved Works Feed smaller cards */
+.works-feed {
+  flex: 1;
+  min-width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.empty-feed { text-align: center; color: #6b7280; font-size: 1rem; }
+
+.user-group {
+  background: #fff;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.user-name {
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+  color: #1f2937;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 6px;
+}
+
+.work-card {
+  background: #f9fafb;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 12px;
+  transition: transform 0.2s;
+}
+.work-card:hover { transform: translateY(-2px); }
+
+.activity { font-size: 0.95rem; color: #374151; margin-bottom: 10px; }
+.proof-img { width: 100%; max-height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 10px; }
+.work-footer { display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; color: #1e40af; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .goodworks-container { flex-direction: column; align-items: center; }
+  .submit-box { max-width: 100%; }
+  .works-feed { min-width: 0; width: 100%; }
+}

@@ -1,0 +1,152 @@
+/* PAGE WRAPPER */
+.alumni-page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px;
+  font-family: "Poppins", sans-serif;
+  background: #f4f7f6;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  background: #0f3d2e;
+  padding: 8px 16px;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  font-size: 2.4rem;
+  color: #0d3326;
+  margin-top: 15px;
+  font-weight: 700;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+/* 2 COLUMN GRID */
+.alumni-layout {
+  display: flex;
+  gap: 25px;
+}
+
+/* LEFT SIDE BOX */
+.left-box {
+  flex: 2;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.08);
+}
+
+/* RIGHT SIDE BOX */
+.right-box {
+  flex: 1;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.08);
+}
+
+/* SEARCH BAR */
+.search-bar {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+}
+
+/* ALUMNI ROW */
+.alumni-row {
+  display: flex;
+  align-items: center;
+  background: #fefefe;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border-left: 6px solid #0f5132;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  background: #0f5132;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.work {
+  color: #0f5132;
+  font-size: 0.85rem;
+  margin-top: 3px;
+}
+
+.contact {
+  margin-left: auto;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+/* REQUEST FORM */
+.request-header {
+  background: #0f5132;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0;
+  border-radius: 10px;
+  border: 1px solid #bbb;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #0f3d2e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE MOBILE VIEW */
+@media (max-width: 768px) {
+  .alumni-layout {
+    flex-direction: column;
+  }
+
+  .left-box, .right-box {
+    width: 100%;
+  }
+}

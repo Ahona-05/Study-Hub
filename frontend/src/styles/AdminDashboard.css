@@ -1,0 +1,78 @@
+.admin-dashboard {
+  padding: 20px;
+  font-family: "Arial", sans-serif;
+}
+
+.admin-close {
+  float: right;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.admin-tabs {
+  margin-top: 15px;
+}
+
+.admin-tabs button {
+  margin-right: 10px;
+  padding: 8px 15px;
+  cursor: pointer;
+  border: 1px solid #888;
+  border-radius: 6px;
+  background-color: #f0f0f0;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.admin-tabs button:hover {
+  background-color: #e0e0e0;
+}
+
+.admin-tabs .active {
+  background-color: #1976d2;
+  color: white;
+  border-color: #1976d2;
+}
+
+.pending-list, .users-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.pending-card, .user-card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  background-color: #fff;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+}
+
+.action-buttons {
+  margin-top: 10px;
+}
+
+.action-buttons button {
+  margin-right: 10px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.action-buttons button:hover {
+  opacity: 0.8;
+}
+
+.proof-img {
+  width: 100%;
+  max-height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 10px;
+}
